@@ -6,7 +6,7 @@ char ch;
 cout << "enter a character: ";
 cin >> ch;
 
-  if (ch == 'A' || ch == 'a' || ch == 'E'           || ch == 'e' || ch == 'I' || ch == 'i' || ch == 'O' || ch == 'o' || ch == 'U' || ch == 'u')  
+  if (ch == 'A' || ch == 'a' || ch == 'E'   || ch == 'e' || ch == 'I' || ch == 'i' || ch == 'O' || ch == 'o' || ch == 'U' || ch == 'u')  
     cout << " vowel. ";
 else if ((ch >= 'A'  && ch <= 'Z' ) || (ch >= 'a' && ch <= 'z' ))
     cout << " consonant. ";
